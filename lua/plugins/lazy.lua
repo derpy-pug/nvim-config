@@ -10,7 +10,12 @@ return {
             vim.cmd('colorscheme rose-pine')
         end
     },
-    { 'nvim-treesitter/nvim-treesitter',  run = ':TSUpdate' },
+    -- {  -- Found in another file
+    --     'nvim-treesitter/nvim-treesitter',
+    --     build = ':TSUpdate',
+    --     branch = 'main',
+    --     lazy = false,
+    -- },
     'nvim-treesitter/nvim-treesitter-context',
     -- 'ThePrimeagen/vim-be-good',
     -- 'nvim-treesitter/playground',
