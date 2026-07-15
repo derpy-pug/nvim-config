@@ -111,7 +111,6 @@ require("mason").setup({
 })
 require('mason-lspconfig').setup({
     ensure_installed = {
-        'denols',
         'ts_ls',
         'eslint',
         'lua_ls',
@@ -127,15 +126,6 @@ require('mason-lspconfig').setup({
     },
 })
 
-local lspconfig = require('lspconfig')
-
-lspconfig.denols.setup {
-  on_attach = on_attach,
-  root_dir = lspconfig.util.root_pattern("deno.json", "deno.jsonc"),
-}
-
-lspconfig.ts_ls.setup {
-  on_attach = on_attach,
-  root_dir = lspconfig.util.root_pattern("package.json"),
-  single_file_support = false
+vim.lsp.config['ts_ls'] = {
+    root_markers = { "tsconfig.json", "jsconfig.json", "package.json", ".git" },
 }
