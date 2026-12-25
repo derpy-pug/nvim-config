@@ -155,6 +155,8 @@ require('mason-lspconfig').setup({
         'clangd',
         'ltex',
         'jdtls',
+        'basedpyright',
+        'ruff'
     },
     handlers = {
         lsp.default_setup,
